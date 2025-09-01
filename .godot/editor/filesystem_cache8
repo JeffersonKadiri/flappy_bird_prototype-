@@ -1,0 +1,10 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1732942443
+icon.svg::CompressedTexture2D::7422840298267361563::1715194818::1715194828::1::::<><>::
+TOC.txt::TextFile::-1::1717108172::0::1::::<><>::
+::res://asset/::1723047520
+BoardTiles.png::CompressedTexture2D::3356359456489765344::1722981465::1723047520::1::::<><>::
+ChessPiecesArray.png::CompressedTexture2D::8057232651841675371::1715194862::1715194922::1::::<><>::
+::res://TempChapter 7/::1732901457
+temp_main_7.gd::GDScript::-1::1732901457::0::1::::<>TileMap<>::
+temp_main_7.tscn::PackedScene::3245598830727352070::1732901457::0::1::::<><>::uid://bn230q4he6dlg::::res://asset/BoardTiles.png<>uid://dm18pd7sgxj04::::res://asset/ChessPiecesArray.png<>res://TempChapter 7/temp_main_7.gd

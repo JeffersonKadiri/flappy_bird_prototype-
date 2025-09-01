@@ -1,0 +1,10 @@
+Chapter 1: Drawing the Board, Placing Pieces on the board
+Chapter 2: Moving the Pieces, Turn Based Chess
+Chapter 3: Highlight piece Move Position, Pawn Valid Moves
+Chapter 4: Other Pieces valid movement
+Chapter 5: Piece Kill movement
+Chapter 6: Other Highlights, New Click
+Chapter 7: 
+Promotion, Castling, Checking King, Checkmate, UI
+
+THINGS TO DO

@@ -1,0 +1,66 @@
+[gd_scene load_steps=7 format=3 uid="uid://bmigsktlkohq1"]
+
+[ext_resource type="Texture2D" uid="uid://bn230q4he6dlg" path="res://asset/BoardTiles.png" id="1_yalxt"]
+[ext_resource type="Texture2D" uid="uid://dm18pd7sgxj04" path="res://asset/ChessPiecesArray.png" id="2_5hh2k"]
+[ext_resource type="Script" path="res://TempChapter 7/temp_main_7.gd" id="4_07wo2"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7kbp5"]
+texture = ExtResource("1_yalxt")
+texture_region_size = Vector2i(64, 64)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/next_alternative_id = 3
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2djj5"]
+texture = ExtResource("2_5hh2k")
+texture_region_size = Vector2i(60, 60)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+5:1/0 = 0
+4:1/0 = 0
+3:1/0 = 0
+2:1/0 = 0
+1:1/0 = 0
+0:1/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_tx03q"]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_7kbp5")
+sources/1 = SubResource("TileSetAtlasSource_2djj5")
+
+[node name="Main" type="TileMap"]
+tile_set = SubResource("TileSet_tx03q")
+format = 2
+layer_0/name = "ChessBoardLayer"
+layer_0/tile_data = PackedInt32Array(0, 65536, 0, 65536, 0, 0, 131072, 65536, 0, 196608, 0, 0, 262144, 65536, 0, 327680, 0, 0, 393216, 65536, 0, 458752, 0, 0, 1, 0, 0, 65537, 65536, 0, 131073, 0, 0, 196609, 65536, 0, 262145, 0, 0, 327681, 65536, 0, 393217, 0, 0, 458753, 65536, 0, 2, 65536, 0, 65538, 0, 0, 131074, 65536, 0, 196610, 0, 0, 262146, 65536, 0, 327682, 0, 0, 393218, 65536, 0, 458754, 0, 0, 3, 0, 0, 65539, 65536, 0, 131075, 0, 0, 196611, 65536, 0, 262147, 0, 0, 327683, 65536, 0, 393219, 0, 0, 458755, 65536, 0, 4, 65536, 0, 65540, 0, 0, 131076, 65536, 0, 196612, 0, 0, 262148, 65536, 0, 327684, 0, 0, 393220, 65536, 0, 458756, 0, 0, 5, 0, 0, 65541, 65536, 0, 131077, 0, 0, 196613, 65536, 0, 262149, 0, 0, 327685, 65536, 0, 393221, 0, 0, 458757, 65536, 0, 6, 65536, 0, 65542, 0, 0, 131078, 65536, 0, 196614, 0, 0, 262150, 65536, 0, 327686, 0, 0, 393222, 65536, 0, 458758, 0, 0, 7, 0, 0, 65543, 65536, 0, 131079, 0, 0, 196615, 65536, 0, 262151, 0, 0, 327687, 65536, 0, 393223, 0, 0, 458759, 65536, 0)
+layer_1/name = "PossibleMoves"
+layer_1/tile_data = PackedInt32Array()
+layer_2/name = "Highlights"
+layer_2/tile_data = PackedInt32Array()
+layer_3/name = "ChessPieceLayer"
+layer_3/tile_data = PackedInt32Array(0, 131073, 0, 1, 196609, 0, 2, 262145, 0, 3, 1, 0, 4, 65537, 0, 5, 262145, 0, 6, 196609, 0, 7, 131073, 0, 65536, 327681, 0, 65537, 327681, 0, 65538, 327681, 0, 65539, 327681, 0, 65540, 327681, 0, 65541, 327681, 0, 65542, 327681, 0, 65543, 327681, 0, 393216, 327681, 1, 393217, 327681, 1, 393218, 327681, 1, 393219, 327681, 1, 393220, 327681, 1, 393221, 327681, 1, 393222, 327681, 1, 393223, 327681, 1, 458752, 131073, 1, 458753, 196609, 1, 458754, 262145, 1, 458755, 1, 1, 458756, 65537, 1, 458757, 262145, 1, 458758, 196609, 1, 458759, 131073, 1)
+script = ExtResource("4_07wo2")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+anchor_mode = 0
+zoom = Vector2(1.265, 1.265)
+
+[node name="Label" type="Label" parent="."]
+offset_left = 517.0
+offset_top = 9.0
+offset_right = 575.0
+offset_bottom = 58.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 35
